@@ -43,6 +43,7 @@ const comparisonData = [
   }
 ];
 
+/** Displays a collapsible specification matrix comparing subscription tiers. */
 export default function ComparisonMatrix() {
   const [isExpanded, setIsExpanded] = useState(false);
   const { formatPrice } = useCurrency();
