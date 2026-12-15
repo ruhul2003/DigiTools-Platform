@@ -7,6 +7,7 @@ import { useCart } from "../context/CartContext";
 import { useWishlist } from "../context/WishlistContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders a grid card for a digital tool with cart, wishlist, and quick-view actions. */
 export default function ToolCard({ tool, onQuickView }) {
   const { addToCart, cartItems } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
