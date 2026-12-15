@@ -27,6 +27,7 @@ const stats = [
   }
 ];
 
+/** Displays key platform adoption and customer rating metrics. */
 export default function Ratings() {
   return (
     <section className="relative -mt-4 z-20 w-11/12 max-w-7xl mx-auto mb-16">
