@@ -9,6 +9,7 @@ import { useWishlist } from "../context/WishlistContext";
 import { useTheme } from "../context/ThemeContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders the sticky navigation bar with theme, currency, wishlist, and cart controls. */
 export default function Navbar() {
   const { cartItems, setIsCartOpen } = useCart();
   const { wishlist } = useWishlist();
