@@ -4,6 +4,7 @@ import { createContext, useContext, useState, useEffect } from "react";
 
 const WishlistContext = createContext(null);
 
+/** Provides saved wishlist tool IDs synced with localStorage. */
 export function WishlistProvider({ children }) {
   const [wishlist, setWishlist] = useState([]);
 
