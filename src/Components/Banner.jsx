@@ -58,6 +58,7 @@ export default function Banner({ onSearchSubmit }) {
               type="text"
               value={query}
               onChange={(e) => setQuery(e.target.value)}
+              aria-label="Search digital tools"
               placeholder="Search AI writing, blueprints, templates, career kits..."
               className="w-full pl-11 pr-32 py-3.5 rounded-2xl border border-slate-200 dark:border-slate-700/80 bg-white dark:bg-slate-900 text-xs sm:text-sm text-slate-800 dark:text-slate-200 shadow-sm focus:outline-none focus:ring-2 focus:ring-purple-500"
             />
