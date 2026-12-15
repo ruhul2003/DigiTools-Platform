@@ -11,7 +11,7 @@ Built with a focus on speed, developer experience, and modern UI/UX standards:
 - **Framework**: [Next.js](https://nextjs.org/) (App Router, Server & Client Components, Turbopack)
 - **Runtime**: React 19
 - **Styling**: Modern Tailwind CSS & PostCSS
-- **State Management**: React Context (`ThemeContext`, `CartContext`, `WishlistContext`) with LocalStorage synchronization
+- **State Management**: React Context (`ThemeContext`, `CurrencyContext`, `CartContext`, `WishlistContext`) with LocalStorage synchronization
 - **Icons**: React Icons (Lucide, Feather, FontAwesome, Ionicons)
 - **Deployment**: Zero-config static & edge routing ready
 
