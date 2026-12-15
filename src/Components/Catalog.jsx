@@ -8,6 +8,7 @@ import { toolsData, categoriesList } from "../data/toolsData";
 import { useWishlist } from "../context/WishlistContext";
 import { FiSearch, FiSliders, FiHeart, FiRefreshCw, FiGrid, FiList } from "react-icons/fi";
 
+/** Displays the filterable and sortable digital tools catalog. */
 export default function Catalog({ initialSearch = "" }) {
   const [selectedCategory, setSelectedCategory] = useState("All");
   const [searchQuery, setSearchQuery] = useState(initialSearch);
