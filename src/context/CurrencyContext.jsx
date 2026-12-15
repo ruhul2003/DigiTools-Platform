@@ -12,6 +12,7 @@ export const currencies = {
 
 export const AVAILABLE_CURRENCIES = Object.values(currencies);
 
+/** Provides active currency selection and price formatting helpers. */
 export function CurrencyProvider({ children }) {
   const [currency, setCurrencyState] = useState("USD");
 
