@@ -22,6 +22,7 @@ export const metadata = {
   },
 };
 
+/** Wraps the application with global providers and shared navigation chrome. */
 export default function RootLayout({ children }) {
   return (
     <html lang="en" suppressHydrationWarning>
