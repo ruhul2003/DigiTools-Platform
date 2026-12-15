@@ -6,6 +6,7 @@ import Image from "next/image";
 import { FiSliders, FiX, FiArrowRight } from "react-icons/fi";
 import { toolsData } from "../data/toolsData";
 
+/** Renders a floating bar showing tools currently queued for comparison. */
 export default function CompareFloatingBar() {
   const [compareIds, setCompareIds] = useState([]);
   const [mounted, setMounted] = useState(false);
