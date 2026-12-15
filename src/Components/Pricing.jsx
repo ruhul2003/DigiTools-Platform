@@ -5,6 +5,7 @@ import { FiCheck, FiZap, FiArrowRight } from "react-icons/fi";
 import { useCart } from "../context/CartContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders subscription pricing tiers with monthly and annual billing toggles. */
 export default function Pricing() {
   const [billingCycle, setBillingCycle] = useState("monthly"); // "monthly" or "annual"
   const { showToast, setIsCheckoutOpen } = useCart();
