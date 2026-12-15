@@ -2,7 +2,7 @@
 
 import Image from "next/image";
 import { useState } from "react";
-import { FiCheckCircle, FiCompass, FiShield, FiSend } from "react-icons/fi";
+import { FiCheckCircle } from "react-icons/fi";
 
 const stepsList = [
   {
