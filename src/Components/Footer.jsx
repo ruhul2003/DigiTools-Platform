@@ -7,6 +7,7 @@ import { FaInstagram, FaFacebook, FaXTwitter } from "react-icons/fa6";
 import { useCurrency, AVAILABLE_CURRENCIES } from "../context/CurrencyContext";
 import { useCart } from "../context/CartContext";
 
+/** Renders the site footer with navigation links, voucher generator, and currency switcher. */
 export default function Footer() {
   const currentYear = new Date().getFullYear();
   const { currency, setCurrency } = useCurrency();
