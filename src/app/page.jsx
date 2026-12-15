@@ -11,6 +11,7 @@ import Testimonials from "../Components/Testimonials";
 import Faq from "../Components/Faq";
 import Ready from "../Components/Ready";
 
+/** Renders the main landing page and connects hero search to the catalog. */
 export default function HomePage() {
   const [initialSearch, setInitialSearch] = useState("");
 
