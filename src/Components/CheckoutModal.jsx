@@ -5,6 +5,7 @@ import { FiX, FiCheckCircle, FiShield, FiLock, FiDownload, FiCreditCard, FiKey, 
 import { useCart } from "../context/CartContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders the simulated checkout modal with instant license key generation. */
 export default function CheckoutModal() {
   const {
     isCheckoutOpen,
