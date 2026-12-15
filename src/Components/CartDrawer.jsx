@@ -6,6 +6,7 @@ import { FiX, FiTrash2, FiPlus, FiMinus, FiTag, FiShoppingBag, FiArrowRight } fr
 import { useCart } from "../context/CartContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders the slide-over shopping cart drawer with coupon and quantity controls. */
 export default function CartDrawer() {
   const {
     isCartOpen,
