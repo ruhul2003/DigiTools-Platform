@@ -7,6 +7,7 @@ const ThemeContext = createContext({
   toggleTheme: () => {},
 });
 
+/** Provides light and dark theme state persisted in localStorage. */
 export function ThemeProvider({ children }) {
   const [theme, setTheme] = useState("light");
   const [mounted, setMounted] = useState(false);
