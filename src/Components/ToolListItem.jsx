@@ -7,6 +7,7 @@ import { useCart } from "../context/CartContext";
 import { useWishlist } from "../context/WishlistContext";
 import { useCurrency } from "../context/CurrencyContext";
 
+/** Renders a horizontal list row for a digital tool in list view mode. */
 export default function ToolListItem({ tool, onQuickView }) {
   const { addToCart, cartItems } = useCart();
   const { toggleWishlist, isInWishlist } = useWishlist();
