@@ -6,6 +6,7 @@ import { FiStar, FiCheckCircle, FiEdit3, FiX, FiFilter } from "react-icons/fi";
 import { initialTestimonials } from "../data/testimonialsData";
 import { useCart } from "../context/CartContext";
 
+/** Renders customer reviews with rating filters and local review submission. */
 export default function Testimonials() {
   const [reviews, setReviews] = useState(initialTestimonials);
   const [ratingFilter, setRatingFilter] = useState("all");
